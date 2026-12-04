@@ -1,0 +1,192 @@
+{
+  "repository": "korvect/nauterm",
+  "generatedAt": "2026-12-04T05:12:18.727Z",
+  "clients": {
+    "nauterm": {
+      "tag": "v0.4.4",
+      "name": "Nauterm 0.4.4",
+      "publishedAt": "2026-12-04T02:53:14Z",
+      "url": "https://github.com/korvect/nauterm/releases/tag/v0.4.4",
+      "checksumsUrl": "https://github.com/korvect/nauterm/releases/download/v0.4.4/SHA256SUMS.txt",
+      "assets": [
+        {
+          "name": "nauterm-0.4.4-94.linux-arm64.rpm",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm-0.4.4-94.linux-arm64.rpm",
+          "size": 33788805,
+          "digest": "sha256:54a876dfcb85887eb095fe857302653b9e881811bc24e44a2fbd799bd72d387c"
+        },
+        {
+          "name": "nauterm-0.4.4-94.linux-x86_64.rpm",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm-0.4.4-94.linux-x86_64.rpm",
+          "size": 35103018,
+          "digest": "sha256:918e2b8ef5ba2441524bc7bd3159c82a3891dd2b1a995d2bc902ba16d575bb99"
+        },
+        {
+          "name": "Nauterm-0.4.4-linux-arm64.AppImage.tar.gz",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-linux-arm64.AppImage.tar.gz",
+          "size": 45460389,
+          "digest": "sha256:4fc95fe8d07fa830bedabb7d459f34a4c5d74decea803fb2f0ec585e89733a0c"
+        },
+        {
+          "name": "Nauterm-0.4.4-linux-x86_64.AppImage.tar.gz",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-linux-x86_64.AppImage.tar.gz",
+          "size": 47444747,
+          "digest": "sha256:422e73a020452837f6a56472c6343e9ceee0755dfdd4effbb329763bc4686b51"
+        },
+        {
+          "name": "Nauterm-0.4.4-macos-arm64.app.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-macos-arm64.app.zip",
+          "size": 42775186,
+          "digest": "sha256:8adfa2ddcdcc2635899f0474c2bf8e7beff7569c7ee045ba942392a2f896e628"
+        },
+        {
+          "name": "Nauterm-0.4.4-macos-arm64.dmg",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-macos-arm64.dmg",
+          "size": 43079168,
+          "digest": "sha256:eb6060a3040ad57f77f1c4ada3b952cad57b1cefd0911a924328dbf65b26293f"
+        },
+        {
+          "name": "Nauterm-0.4.4-macos-x86_64.app.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-macos-x86_64.app.zip",
+          "size": 44494074,
+          "digest": "sha256:df4b5a6d69ba977b90fd91134ad681351d90595a527a698191302ff6a5f2508a"
+        },
+        {
+          "name": "Nauterm-0.4.4-macos-x86_64.dmg",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-macos-x86_64.dmg",
+          "size": 44810240,
+          "digest": "sha256:b02185df33a2bc01d96d32c8e5fe44f095aff08f4f159c00a00a4522d447f5de"
+        },
+        {
+          "name": "Nauterm-0.4.4-windows-arm64-setup.exe",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-windows-arm64-setup.exe",
+          "size": 25483012,
+          "digest": "sha256:7e7bbb8568b6b8e21b264cfae0c843babac88f00e5229d9725a37a1f1a4f55e9"
+        },
+        {
+          "name": "Nauterm-0.4.4-windows-arm64.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-windows-arm64.zip",
+          "size": 34892449,
+          "digest": "sha256:d689b6073d5d22885c31143b08b4fb7458ac5304c9d3d55a550d2db2c2813cf8"
+        },
+        {
+          "name": "Nauterm-0.4.4-windows-x86_64-setup.exe",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-windows-x86_64-setup.exe",
+          "size": 27113750,
+          "digest": "sha256:3ecc2a958f88ea120b9dec4fb24875b3a489b363a1f0651dea19537724310175"
+        },
+        {
+          "name": "Nauterm-0.4.4-windows-x86_64.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-0.4.4-windows-x86_64.zip",
+          "size": 36748681,
+          "digest": "sha256:3f67577f1f2b5c5f86c57f6e73ef9566deb17e5fa417f2f4e916fb3c2ce26c13"
+        },
+        {
+          "name": "nauterm_0.4.4-94_linux-arm64.deb",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm_0.4.4-94_linux-arm64.deb",
+          "size": 33804004,
+          "digest": "sha256:696211935d7fc53d318437550b93ba9bcb52991fce937aec6a57cbc47c5228e6"
+        },
+        {
+          "name": "nauterm_0.4.4-94_linux-x86_64.deb",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm_0.4.4-94_linux-x86_64.deb",
+          "size": 35131236,
+          "digest": "sha256:6d59985b878d26512d81f5a51caf251b61b6b815578189aa31e7cdc0b7347e29"
+        }
+      ]
+    },
+    "nauterm-rs": {
+      "tag": "v0.4.4",
+      "name": "Nauterm 0.4.4",
+      "publishedAt": "2026-12-04T02:53:14Z",
+      "url": "https://github.com/korvect/nauterm/releases/tag/v0.4.4",
+      "checksumsUrl": "https://github.com/korvect/nauterm/releases/download/v0.4.4/SHA256SUMS.txt",
+      "assets": [
+        {
+          "name": "nauterm-rs-0.4.4-94.linux-arm64.rpm",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm-rs-0.4.4-94.linux-arm64.rpm",
+          "size": 37066136,
+          "digest": "sha256:dda88bd238b57ff603b79522d2d4d27e9e4080dc4e312532e246cbda56b0dbd0"
+        },
+        {
+          "name": "nauterm-rs-0.4.4-94.linux-x86_64.rpm",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm-rs-0.4.4-94.linux-x86_64.rpm",
+          "size": 39121713,
+          "digest": "sha256:8940079a0a677da2d67d9a2ba4725114f4fa49abacba336f8b395db640a87bc7"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-linux-arm64.AppImage.tar.gz",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-linux-arm64.AppImage.tar.gz",
+          "size": 43733142,
+          "digest": "sha256:4fdf2046ed4ed74c72bce64c23a11450a280f67847ea9d5378c03b49f3fbb994"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-linux-x86_64.AppImage.tar.gz",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-linux-x86_64.AppImage.tar.gz",
+          "size": 45771246,
+          "digest": "sha256:02c3d06b76525cc5fa7315548a070eccc7e91e9734151ea8e53ba6f01bd353db"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-macos-arm64.app.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-macos-arm64.app.zip",
+          "size": 28040602,
+          "digest": "sha256:47705ac7d9e51cc66a88d0ba34b4dba2ae81c1d7e7c2b7421dc278a5a9a58d52"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-macos-arm64.dmg",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-macos-arm64.dmg",
+          "size": 28145152,
+          "digest": "sha256:54b0833b75afe0e25c7ea8abafc48619989ffecc678b73900aea738948e9f8d1"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-macos-x86_64.app.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-macos-x86_64.app.zip",
+          "size": 31116996,
+          "digest": "sha256:d0847d63a0bacad5cb69dde0af28eeec635d915e08667a0ed1abbd8897337260"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-macos-x86_64.dmg",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-macos-x86_64.dmg",
+          "size": 31314432,
+          "digest": "sha256:31143a7dc039d6f3a828f7ce237fd3b9380a82f4ba9403da29ae589bae77b151"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-windows-arm64-setup.exe",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-windows-arm64-setup.exe",
+          "size": 23143610,
+          "digest": "sha256:c6190abefef96af4716dda38c53f15bf92526d8e8a78e6bb78d1d709b8f09436"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-windows-arm64.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-windows-arm64.zip",
+          "size": 33393751,
+          "digest": "sha256:14592e7832fae15950e78c5cd23fe55242935faf19a05e4f33d473d494b541da"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-windows-x86_64-setup.exe",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-windows-x86_64-setup.exe",
+          "size": 25413546,
+          "digest": "sha256:5addf4d1d7b201191538a1971fb94e74633944ef01887c92e59bd084f86ffde0"
+        },
+        {
+          "name": "Nauterm-RS-0.4.4-windows-x86_64.zip",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/Nauterm-RS-0.4.4-windows-x86_64.zip",
+          "size": 35368721,
+          "digest": "sha256:bf4b0c1cddf6acbd8fdd5f1a82c9c3b05c6be1fddf587f29cb5826c84bca03fd"
+        },
+        {
+          "name": "nauterm-rs_0.4.4-94_linux-arm64.deb",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm-rs_0.4.4-94_linux-arm64.deb",
+          "size": 37063400,
+          "digest": "sha256:2ec185a99ff8253a5430788d7a8734cd11d36b40cef91455c2b52e4ce6f81f28"
+        },
+        {
+          "name": "nauterm-rs_0.4.4-94_linux-x86_64.deb",
+          "url": "https://github.com/korvect/nauterm/releases/download/v0.4.4/nauterm-rs_0.4.4-94_linux-x86_64.deb",
+          "size": 39148530,
+          "digest": "sha256:14356f01ff93e06438a006a1363bcd3a6c9eebe27bb0165072000ab4c0f578ff"
+        }
+      ]
+    }
+  }
+}

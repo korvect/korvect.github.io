@@ -1,13 +1,13 @@
 {
-  "name": "Nauterm — Remote access, under your control",
+  "name": "Nauterm — Terminal, SSH & SFTP client",
   "short_name": "Nauterm",
-  "description": "A native SSH, Mosh, SFTP, and remote terminal workspace for macOS, Linux, and Windows.",
+  "description": "A source-available desktop terminal, SSH, Mosh and SFTP client for macOS, Windows and Linux.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#06131b",
-  "theme_color": "#06131b",
+  "background_color": "#06111d",
+  "theme_color": "#06111d",
   "icons": [
     {
       "src": "/brand/app-icon.png",

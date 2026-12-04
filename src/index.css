@@ -1,252 +1,212 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/hanken-grotesk";
+@import "@fontsource-variable/jetbrains-mono";
 
-@layer base {
-  :root {
-    --background: 201 64% 6%;
-    --foreground: 174 30% 93%;
-    --border: 0 0% 100% / 0.12;
-    --input: 0 0% 100% / 0.12;
-    --ring: 187 69% 50%;
-    --primary: 187 69% 50%;
-    --primary-foreground: 195 75% 7%;
-    --secondary: 197 48% 12%;
-    --secondary-foreground: 174 30% 93%;
-    --muted: 197 38% 15%;
-    --muted-foreground: 183 12% 62%;
-    --accent: 160 65% 67%;
-    --accent-foreground: 177 55% 8%;
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Nauterm = naus (ship) + terminal (harbor).
+ * Abyss  — deep water under every session (surfaces)
+ * Chart  — nautical chart paper (light sections, text on dark)
+ * Beacon — lighthouse amber, the single action color
+ * Tide   — sea-glass teal, reserved for live prompts and status
+ */
+@theme {
+  --color-abyss-950: #040b14;
+  --color-abyss-900: #06111d;
+  --color-abyss-800: #0a1a2b;
+  --color-abyss-700: #10263c;
+  --color-abyss-600: #1a3753;
+  --color-abyss-500: #2a4d6e;
+  --color-chart-50: #f7f3ea;
+  --color-chart-100: #efe8d8;
+  --color-chart-200: #e2d8c2;
+  --color-chart-300: #cbbd9f;
+  --color-ink: #0b1e30;
+  --color-beacon-300: #ffcf85;
+  --color-beacon-400: #f8b957;
+  --color-beacon-500: #f4a93c;
+  --color-beacon-600: #d98a1c;
+  --color-tide-300: #9fe0d3;
+  --color-tide-400: #6fc7b8;
+  --color-tide-500: #45a99a;
+
+  --animate-drift: drift 60s linear infinite;
+  --animate-ping-slow: sonar 4.8s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+  --animate-blink: blink 1.1s steps(2, start) infinite;
+
+  @keyframes drift {
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
   }
-
-  * {
-    @apply border-border;
+  @keyframes sonar {
+    0% {
+      transform: scale(0.15);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 0;
+    }
   }
-
-  html {
-    scroll-behavior: smooth;
-    background: #06131b;
-  }
-
-  body {
-    @apply m-0 bg-background font-sans text-foreground antialiased;
-    min-width: 320px;
-    font-feature-settings: "ss01" 1, "ss03" 1;
-  }
-
-  button,
-  a {
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  button {
-    font: inherit;
+  @keyframes blink {
+    to {
+      visibility: hidden;
+    }
   }
 }
 
-@layer utilities {
-  .text-balance {
+@theme inline {
+  --font-sans: "Hanken Grotesk Variable", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-heading: "Fraunces Variable", "Songti SC", "Noto Serif SC", "STSong", serif;
+  --font-display: "Fraunces Variable", "Songti SC", "Noto Serif SC", "STSong", serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SFMono-Regular", monospace;
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Night chart: the default, dark surface. */
+:root {
+  color-scheme: dark;
+  --background: var(--color-abyss-900);
+  --foreground: var(--color-chart-100);
+  --card: var(--color-abyss-800);
+  --card-foreground: var(--color-chart-100);
+  --popover: var(--color-abyss-800);
+  --popover-foreground: var(--color-chart-100);
+  --primary: var(--color-beacon-500);
+  --primary-foreground: var(--color-abyss-950);
+  --secondary: var(--color-abyss-700);
+  --secondary-foreground: var(--color-chart-100);
+  --muted: var(--color-abyss-700);
+  --muted-foreground: color-mix(in oklch, var(--color-chart-100) 62%, transparent);
+  --accent: var(--color-abyss-700);
+  --accent-foreground: var(--color-chart-50);
+  --destructive: oklch(0.7 0.19 22);
+  --border: color-mix(in oklch, var(--color-chart-100) 12%, transparent);
+  --input: color-mix(in oklch, var(--color-chart-100) 16%, transparent);
+  --ring: var(--color-beacon-400);
+  --radius: 0.625rem;
+}
+
+/* Day chart: paper sections that keep the same components. */
+.theme-surface {
+  color-scheme: light;
+  --background: var(--color-chart-100);
+  --foreground: var(--color-ink);
+  --card: var(--color-chart-50);
+  --card-foreground: var(--color-ink);
+  --popover: var(--color-chart-50);
+  --popover-foreground: var(--color-ink);
+  --primary: var(--color-ink);
+  --primary-foreground: var(--color-chart-50);
+  --secondary: var(--color-chart-200);
+  --secondary-foreground: var(--color-ink);
+  --muted: var(--color-chart-200);
+  --muted-foreground: color-mix(in oklch, var(--color-ink) 64%, transparent);
+  --accent: var(--color-chart-200);
+  --accent-foreground: var(--color-ink);
+  --border: color-mix(in oklch, var(--color-ink) 14%, transparent);
+  --input: color-mix(in oklch, var(--color-ink) 20%, transparent);
+  --ring: var(--color-beacon-600);
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply scroll-smooth font-sans antialiased;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "cv11";
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--color-beacon-500);
+    color: var(--color-abyss-950);
+  }
+  h1,
+  h2,
+  h3 {
     text-wrap: balance;
   }
-
-  .text-pretty {
+  p {
     text-wrap: pretty;
   }
 }
 
-.hero-grid {
-  background-color: #06131b;
-  background-image:
-    linear-gradient(rgba(83, 195, 211, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(83, 195, 211, 0.045) 1px, transparent 1px);
-  background-size: 56px 56px;
-  background-position: center top;
-}
-
-.hero-grid::after {
-  position: absolute;
-  inset: 0;
-  content: "";
-  pointer-events: none;
-  background:
-    linear-gradient(180deg, rgba(6, 19, 27, 0.08) 0%, rgba(6, 19, 27, 0) 45%, #06131b 100%),
-    radial-gradient(circle at 50% 48%, transparent 0%, rgba(4, 20, 29, 0.28) 62%, rgba(3, 12, 18, 0.84) 100%);
-}
-
-.hero-glow {
-  position: absolute;
-  top: 9rem;
-  left: 18%;
-  width: 58vw;
-  height: 45vw;
-  max-height: 700px;
-  border-radius: 9999px;
-  opacity: 0.3;
-  filter: blur(100px);
-  background: radial-gradient(circle, rgba(34, 199, 216, 0.46), rgba(18, 104, 143, 0.16) 42%, transparent 70%);
-  pointer-events: none;
-}
-
-.hero-copy-grid {
-  display: grid;
-  grid-template-areas:
-    "eyebrow"
-    "wordmark"
-    "copy";
-  row-gap: 2rem;
-}
-
-.hero-eyebrow {
-  grid-area: eyebrow;
-}
-
-.hero-wordmark {
-  grid-area: wordmark;
-}
-
-.hero-copy {
-  grid-area: copy;
-}
-
-.brand-wordmark {
-  margin-left: -0.045em;
-  font-size: clamp(4.4rem, 15.5vw, 15rem);
-  font-weight: 680;
-  line-height: 0.75;
-  letter-spacing: -0.085em;
-  white-space: nowrap;
-  color: #e6f3f2;
-  text-shadow: 0 18px 80px rgba(0, 0, 0, 0.35);
-}
-
-@media (min-width: 1024px) {
-  .hero-copy-grid {
-    grid-template-columns: minmax(0, 1fr) 380px;
-    grid-template-areas:
-      "eyebrow copy"
-      "wordmark wordmark";
-    column-gap: 4rem;
-    row-gap: 3rem;
-    align-items: start;
+@layer components {
+  .font-display {
+    font-variation-settings: "SOFT" 30, "WONK" 0;
+    font-optical-sizing: auto;
   }
 
-  .hero-copy {
-    padding-top: 0.1rem;
-  }
-}
-
-@media (min-width: 1280px) {
-  .hero-copy-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 400px;
-    grid-template-areas:
-      "eyebrow copy"
-      "wordmark copy";
-    column-gap: 5rem;
-    row-gap: 2.5rem;
-    padding-bottom: 0;
+  .eyebrow {
+    @apply font-mono text-[11px] font-medium tracking-[0.2em] uppercase;
   }
 
-  .hero-wordmark {
-    margin-top: 0;
-    width: 125%;
-    font-size: clamp(10.625rem, 14.375vw, 15rem);
-    transform: scaleX(0.8);
-    transform-origin: left center;
+  /* Faint chart grid with latitude and longitude ticks. */
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, color-mix(in oklch, currentColor 7%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklch, currentColor 7%, transparent) 1px, transparent 1px);
+    background-size: 96px 96px;
   }
 
-  .hero-copy {
-    position: static;
-    width: auto;
-  }
-}
-
-.security-grid {
-  background-image:
-    linear-gradient(rgba(116, 229, 199, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(116, 229, 199, 0.07) 1px, transparent 1px);
-  background-size: 64px 64px;
-}
-
-.security-grid::after {
-  position: absolute;
-  inset: 0;
-  content: "";
-  pointer-events: none;
-  background: radial-gradient(circle at 8% 15%, rgba(67, 213, 202, 0.15), transparent 40%);
-}
-
-.open-source-orbit {
-  position: absolute;
-  width: min(70vw, 850px);
-  aspect-ratio: 1;
-  right: -25%;
-  top: 50%;
-  transform: translateY(-50%);
-  border: 1px solid rgba(40, 199, 216, 0.18);
-  border-radius: 9999px;
-  box-shadow:
-    0 0 0 80px rgba(40, 199, 216, 0.035),
-    0 0 0 160px rgba(40, 199, 216, 0.022),
-    inset 0 0 120px rgba(40, 199, 216, 0.07);
-}
-
-.open-source-orbit::before,
-.open-source-orbit::after {
-  position: absolute;
-  content: "";
-  border-radius: 9999px;
-  background: #28c7d8;
-  box-shadow: 0 0 28px rgba(40, 199, 216, 0.68);
-}
-
-.open-source-orbit::before {
-  width: 8px;
-  height: 8px;
-  top: 14%;
-  left: 16%;
-}
-
-.open-source-orbit::after {
-  width: 5px;
-  height: 5px;
-  right: 8%;
-  bottom: 28%;
-}
-
-@media (max-width: 1023px) {
-  .brand-wordmark {
-    font-size: clamp(4rem, 19vw, 9rem);
-  }
-}
-
-@media (max-width: 639px) {
-  .hero-grid {
-    background-size: 38px 38px;
-  }
-
-  .brand-wordmark {
-    font-size: clamp(3.8rem, 20vw, 6rem);
-    letter-spacing: -0.08em;
-  }
-
-  .open-source-orbit {
-    right: -60%;
-    width: 120vw;
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.07;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
+    animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
   }
 }

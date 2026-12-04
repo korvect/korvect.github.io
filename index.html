@@ -2,50 +2,49 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#06131b" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="application-name" content="Nauterm" />
-    <meta name="apple-mobile-web-app-title" content="Nauterm" />
-    <meta name="author" content="Korvect" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Nauterm — Terminal, SSH &amp; SFTP client for macOS, Windows and Linux</title>
     <meta
       name="description"
-      content="Nauterm is a native terminal and remote access workspace for SSH, Mosh, SFTP, port forwarding, encrypted sync, and optional AI assistance."
+      content="Nauterm is a source-available desktop terminal, SSH, Mosh and SFTP client with port forwarding, snippets and end-to-end encrypted sync. Available as Nauterm and Nauterm RS."
     />
+    <meta name="theme-color" content="#06111d" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="application-name" content="Nauterm" />
+    <meta name="author" content="Korvect" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
 
     <link rel="canonical" href="https://korvect.github.io/" />
-    <link rel="alternate" hreflang="en" href="https://korvect.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://korvect.github.io/?lang=en" />
+    <link rel="alternate" hreflang="zh-CN" href="https://korvect.github.io/?lang=zh" />
     <link rel="alternate" hreflang="x-default" href="https://korvect.github.io/" />
-
-    <meta property="og:site_name" content="Nauterm" />
-    <meta property="og:title" content="Nauterm — SSH, SFTP &amp; Remote Terminal Workspace" />
-    <meta
-      property="og:description"
-      content="Terminal, SSH, SFTP, port forwarding, encrypted sync, and optional AI assistance in one native desktop workspace."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://korvect.github.io/" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:image" content="https://korvect.github.io/screenshots/workspace.png" />
-    <meta property="og:image:secure_url" content="https://korvect.github.io/screenshots/workspace.png" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1686" />
-    <meta property="og:image:height" content="891" />
-    <meta property="og:image:alt" content="Nauterm workspace showing multiple live terminal sessions" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Nauterm — SSH, SFTP &amp; Remote Terminal Workspace" />
-    <meta
-      name="twitter:description"
-      content="Terminal, SSH, SFTP, port forwarding, encrypted sync, and optional AI assistance in one native desktop workspace."
-    />
-    <meta name="twitter:image" content="https://korvect.github.io/screenshots/workspace.png" />
-    <meta name="twitter:image:alt" content="Nauterm workspace showing multiple live terminal sessions" />
 
     <link rel="icon" type="image/png" sizes="512x512" href="/brand/app-icon.png" />
     <link rel="apple-touch-icon" href="/brand/app-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://api.github.com" crossorigin />
+
+    <meta property="og:site_name" content="Nauterm" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://korvect.github.io/" />
+    <meta property="og:title" content="Nauterm — Chart a course to every server" />
+    <meta
+      property="og:description"
+      content="Terminal, SSH, Mosh, SFTP, port forwarding and end-to-end encrypted sync in one native desktop workspace."
+    />
+    <meta property="og:image" content="https://korvect.github.io/screenshots/workspace.png" />
+    <meta property="og:image:width" content="1686" />
+    <meta property="og:image:height" content="891" />
+    <meta property="og:image:alt" content="Nauterm workspace with several live terminal sessions" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nauterm — Chart a course to every server" />
+    <meta
+      name="twitter:description"
+      content="Terminal, SSH, Mosh, SFTP, port forwarding and end-to-end encrypted sync in one native desktop workspace."
+    />
+    <meta name="twitter:image" content="https://korvect.github.io/screenshots/workspace.png" />
 
     <script type="application/ld+json">
       {
@@ -56,64 +55,50 @@
             "@id": "https://korvect.github.io/#website",
             "url": "https://korvect.github.io/",
             "name": "Nauterm",
-            "description": "A native SSH, Mosh, SFTP, and remote terminal workspace for macOS, Linux, and Windows.",
-            "inLanguage": "en"
+            "inLanguage": ["en", "zh-CN"]
           },
           {
             "@type": "SoftwareApplication",
-            "@id": "https://korvect.github.io/#software",
+            "@id": "https://korvect.github.io/#nauterm",
             "name": "Nauterm",
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "Terminal emulator, SSH and SFTP client",
+            "operatingSystem": "macOS, Windows, Linux",
             "url": "https://korvect.github.io/",
+            "downloadUrl": "https://korvect.github.io/#download",
             "image": "https://korvect.github.io/brand/app-icon.png",
             "screenshot": "https://korvect.github.io/screenshots/workspace.png",
-            "description": "A native terminal and remote access workspace with SSH, Mosh, SFTP, port forwarding, encrypted sync, and optional AI assistance.",
-            "applicationCategory": "DeveloperApplication",
-            "applicationSubCategory": "Terminal emulator and remote access client",
-            "operatingSystem": ["macOS", "Linux", "Windows"],
-            "softwareVersion": "0.2.3",
-            "downloadUrl": "https://github.com/korvect/nauterm/releases/latest",
-            "installUrl": "https://github.com/korvect/nauterm/releases/latest",
-            "codeRepository": "https://github.com/korvect/nauterm",
             "license": "https://github.com/korvect/nauterm/blob/main/LICENSE",
             "isAccessibleForFree": true,
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD",
-              "availability": "https://schema.org/InStock"
-            },
-            "author": {
-              "@type": "Organization",
-              "name": "Korvect",
-              "url": "https://github.com/korvect"
-            },
-            "featureList": [
-              "SSH and Mosh remote terminals",
-              "SFTP file transfer",
-              "Port forwarding",
-              "Encrypted workspace sync",
-              "Optional AI assistance"
-            ]
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@type": "Organization", "name": "Korvect", "url": "https://github.com/korvect" },
+            "sameAs": ["https://github.com/korvect/nauterm"]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://korvect.github.io/#nauterm-rs",
+            "name": "Nauterm RS",
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "Terminal emulator, SSH and SFTP client",
+            "operatingSystem": "macOS, Windows, Linux",
+            "url": "https://korvect.github.io/#clients",
+            "downloadUrl": "https://korvect.github.io/#download",
+            "license": "https://github.com/korvect/nauterm/blob/main/LICENSE",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@type": "Organization", "name": "Korvect", "url": "https://github.com/korvect" }
           }
         ]
       }
     </script>
-
-    <title>Nauterm — SSH, SFTP &amp; Remote Terminal Workspace</title>
   </head>
   <body>
     <div id="root"></div>
     <noscript>
-      <main>
-        <h1>Nauterm — Remote access, under your control</h1>
-        <p>
-          Nauterm brings terminal sessions, SSH, Mosh, SFTP, port forwarding,
-          encrypted sync, and optional AI assistance into one native desktop workspace.
-        </p>
-        <p>
-          Available for macOS, Linux, and Windows.
-          <a href="https://github.com/korvect/nauterm/releases/latest">Download the latest release</a>.
-        </p>
+      <main style="max-width: 40rem; margin: 6rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif; color: #efe8d8; background: #06111d">
+        <h1>Nauterm</h1>
+        <p>A desktop terminal, SSH and SFTP client with an encrypted, local-first core, for macOS, Windows and Linux.</p>
+        <p><a style="color: #f4a93c" href="https://github.com/korvect/nauterm/releases/latest">Download Nauterm and Nauterm RS from GitHub Releases</a></p>
       </main>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
