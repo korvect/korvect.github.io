@@ -5,7 +5,6 @@ import snapshot from "@/data/releases.json"
 export const REPOSITORY = "korvect/nauterm"
 export const GITHUB_URL = `https://github.com/${REPOSITORY}`
 export const RELEASES_URL = `${GITHUB_URL}/releases`
-export const HOMEBREW_COMMAND = "brew install --cask korvect/nauterm/nauterm"
 
 export type ClientId = "nauterm" | "nauterm-rs"
 export type OsId = "macos" | "windows" | "linux"
@@ -33,6 +32,11 @@ export type Releases = Record<ClientId, ClientRelease | null>
 export const CLIENTS: ClientId[] = ["nauterm", "nauterm-rs"]
 export const OPERATING_SYSTEMS: OsId[] = ["macos", "windows", "linux"]
 export const ARCHITECTURES: ArchId[] = ["arm64", "x86_64"]
+
+export const HOMEBREW_COMMANDS: Record<ClientId, string> = {
+  nauterm: "brew install --cask korvect/nauterm/nauterm",
+  "nauterm-rs": "brew install --cask korvect/nauterm-rs/nauterm-rs",
+}
 
 export const FORMATS: Record<OsId, FormatId[]> = {
   macos: ["dmg", "app-zip"],

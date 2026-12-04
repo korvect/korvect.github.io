@@ -19,7 +19,7 @@ import {
   CLIENTS,
   FORMATS,
   FORMAT_LABELS,
-  HOMEBREW_COMMAND,
+  HOMEBREW_COMMANDS,
   OPERATING_SYSTEMS,
   OS_LABELS,
   RECOMMENDED_FORMATS,
@@ -67,6 +67,7 @@ export function Download() {
   const reduce = useReducedMotion()
   const { releases, client, os, arch, detected, setClient, setOs, setArch } = useDownloadTarget()
   const release = releases[client]
+  const homebrewCommand = HOMEBREW_COMMANDS[client]
   const recommendedFormat = RECOMMENDED_FORMATS[os]
   const recommended = recommendedFormat && findAsset(release, os, arch, recommendedFormat)
   const otherFormats = FORMATS[os]
@@ -280,19 +281,21 @@ export function Download() {
               </div>
             </div>
 
-            {client === "nauterm" && os === "macos" && (
+            {os === "macos" && (
               <div className="rounded-2xl bg-abyss-900 p-5 text-chart-100">
                 <div className="flex items-center justify-between gap-3">
                   <p className="flex items-center gap-2 text-sm font-semibold">
                     <TerminalSquare className="size-4 text-beacon-400" /> {t.download.homebrew}
                   </p>
-                  <CopyButton value={HOMEBREW_COMMAND} label={t.download.copy} copiedLabel={t.download.copied} />
+                  <CopyButton value={homebrewCommand} label={t.download.copy} copiedLabel={t.download.copied} />
                 </div>
                 <pre className="mt-3 overflow-x-auto font-mono text-[13px] text-chart-50">
                   <span className="text-tide-400 select-none">$ </span>
-                  {HOMEBREW_COMMAND}
+                  {homebrewCommand}
                 </pre>
-                <p className="mt-3 text-xs text-chart-100/60">{t.download.homebrewNote}</p>
+                <p className="mt-3 text-xs text-chart-100/60">
+                  {t.download.homebrewNote.replace("{command}", `brew upgrade --cask ${client}`)}
+                </p>
               </div>
             )}
 
